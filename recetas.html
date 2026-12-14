@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Recetas fáciles de jugos para deportistas.">
+  <title>Recetas | VitaFuerza</title>
+  <link rel="icon" href="img/logo/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a href="index.html"><img class="logo" src="img/logo/logo-color.svg" width="210" height="50" alt="VitaFuerza, ir al inicio"></a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="jugos.html">Jugos</a></li>
+          <li><a href="beneficios.html">¿Cuándo tomarlos?</a></li>
+          <li><a href="recetas.html" class="activo" aria-current="page">Recetas</a></li>
+          <li><a href="videos.html">Videos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="encabezado">
+      <div class="contenedor">
+        <p class="migas"><a href="index.html">Inicio</a> / Recetas</p>
+        <h1>Recetas fáciles</h1>
+        <p>Elige una y prepárala en menos de 10 minutos.</p>
+      </div>
+    </section>
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="filtros" role="group" aria-label="Elegir receta">
+          <button type="button" data-receta="platano" aria-pressed="true">Plátano Power</button>
+          <button type="button" data-receta="rojo" aria-pressed="false">Rojo Fuerza</button>
+          <button type="button" data-receta="sandia" aria-pressed="false">Sandía Hidrata</button>
+          <button type="button" data-receta="verde" aria-pressed="false">Verde Vital</button>
+        </div>
+        <article class="receta dos" id="receta-platano">
+          <div><img src="img/fotos/jugo-platano-power.jpg" width="460" height="460" alt="Jugo Plátano Power" class="redonda"></div>
+          <div>
+            <h2>Plátano Power</h2>
+            <h3>Ingredientes</h3>
+            <ul><li>1 plátano</li><li>30 g de avena</li><li>250 ml de leche o yogurt bebible</li></ul>
+            <h3>Preparación</h3>
+            <ol><li>Coloca la leche en la licuadora.</li><li>Agrega el plátano y la avena.</li><li>Licúa 45 segundos y sirve frío.</li></ol>
+          </div>
+        </article>
+        <article class="receta dos" id="receta-rojo">
+          <div><img src="img/fotos/jugo-rojo-fuerza.jpg" width="460" height="460" alt="Jugo Rojo Fuerza" class="redonda"></div>
+          <div>
+            <h2>Rojo Fuerza</h2>
+            <h3>Ingredientes</h3>
+            <ul><li>1 betabel pequeño cocido</li><li>1 manzana</li><li>200 ml de agua</li></ul>
+            <h3>Preparación</h3>
+            <ol><li>Lava y corta los ingredientes.</li><li>Licúa con el agua.</li><li>Tómalo de 2 a 3 horas antes de entrenar.</li></ol>
+          </div>
+        </article>
+        <article class="receta dos" id="receta-sandia">
+          <div><img src="img/fotos/jugo-sandia-hidrata.jpg" width="460" height="460" alt="Jugo Sandía Hidrata" class="redonda"></div>
+          <div>
+            <h2>Sandía Hidrata</h2>
+            <h3>Ingredientes</h3>
+            <ul><li>2 tazas de sandía</li><li>Jugo de medio limón</li><li>Una pizca de sal</li></ul>
+            <h3>Preparación</h3>
+            <ol><li>Corta la sandía y retira semillas.</li><li>Licúa con el limón y la sal.</li><li>Sirve con hielo.</li></ol>
+          </div>
+        </article>
+        <article class="receta dos" id="receta-verde">
+          <div><img src="img/fotos/jugo-verde-vital.jpg" width="460" height="460" alt="Jugo Verde Vital" class="redonda"></div>
+          <div>
+            <h2>Verde Vital</h2>
+            <h3>Ingredientes</h3>
+            <ul><li>1 taza de espinaca</li><li>Medio pepino</li><li>1 manzana y 200 ml de agua</li></ul>
+            <h3>Preparación</h3>
+            <ol><li>Desinfecta las hojas.</li><li>Licúa todo con el agua.</li><li>Toma recién preparado.</li></ol>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="banner">
+      <div class="contenedor centro">
+        <h2>Mira cómo se prepara</h2>
+        <a class="boton" href="videos.html"><img src="img/botones/btn-videos.svg" width="230" height="55" alt="Ver videos"></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor columnas3">
+      <div>
+        <img src="img/logo/logo-blanco.svg" width="210" height="50" alt="VitaFuerza">
+        <p>Jugos naturales para acompañar tu entrenamiento.</p>
+      </div>
+      <div>
+        <h2>Explora</h2>
+        <p><a href="jugos.html">Jugos</a><br><a href="recetas.html">Recetas</a><br><a href="videos.html">Videos</a><br><a href="presentacion.html">Presentación del proyecto</a></p>
+      </div>
+      <div>
+        <h2>Aviso</h2>
+        <p>La información es educativa y no sustituye la orientación de un profesional en nutrición.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

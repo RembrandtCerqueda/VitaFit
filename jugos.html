@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catálogo de ocho jugos para antes, durante y después de entrenar.">
+  <title>Jugos | VitaFuerza</title>
+  <link rel="icon" href="img/logo/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a href="index.html"><img class="logo" src="img/logo/logo-color.svg" width="210" height="50" alt="VitaFuerza, ir al inicio"></a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="jugos.html" class="activo" aria-current="page">Jugos</a></li>
+          <li><a href="beneficios.html">¿Cuándo tomarlos?</a></li>
+          <li><a href="recetas.html">Recetas</a></li>
+          <li><a href="videos.html">Videos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="encabezado">
+      <div class="contenedor">
+        <p class="migas"><a href="index.html">Inicio</a> / Jugos</p>
+        <h1>Nuestros jugos</h1>
+        <p>Filtra por el momento de tu entrenamiento.</p>
+      </div>
+    </section>
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="filtros" role="group" aria-label="Filtrar jugos">
+          <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-filtro="antes" aria-pressed="false">Antes</button>
+          <button type="button" data-filtro="durante" aria-pressed="false">Durante</button>
+          <button type="button" data-filtro="despues" aria-pressed="false">Después</button>
+        </div>
+        <div class="rejilla">
+        <article class="tarjeta" id="rojo-fuerza" data-momento="antes">
+          <img src="img/fotos/jugo-rojo-fuerza.jpg" width="400" height="400" alt="Vaso de jugo Rojo Fuerza">
+          <span class="etiqueta antes">Antes</span>
+          <h3>Rojo Fuerza</h3>
+          <p class="ing">Betabel y manzana</p>
+          <p>El betabel aporta nitratos, que pueden apoyar la resistencia.</p>
+          <a class="boton" href="contacto.html?jugo=Rojo Fuerza"><img src="img/botones/btn-pedir.svg" width="200" height="48" alt="Me interesa Rojo Fuerza"></a>
+        </article>
+        <article class="tarjeta" id="naranja-energia" data-momento="antes">
+          <img src="img/fotos/jugo-naranja-energia.jpg" width="400" height="400" alt="Vaso de jugo Naranja Energía">
+          <span class="etiqueta antes">Antes</span>
+          <h3>Naranja Energía</h3>
+          <p class="ing">Naranja y zanahoria</p>
+          <p>Carbohidratos de fácil digestión y vitamina C.</p>
+          <a class="boton" href="contacto.html?jugo=Naranja Energía"><img src="img/botones/btn-pedir.svg" width="200" height="48" alt="Me interesa Naranja Energía"></a>
+        </article>
+        <article class="tarjeta" id="pina-jengibre" data-momento="antes">
+          <img src="img/fotos/jugo-pina-jengibre.jpg" width="400" height="400" alt="Vaso de jugo Piña Jengibre">
+          <span class="etiqueta antes">Antes</span>
+          <h3>Piña Jengibre</h3>
+          <p class="ing">Piña y jengibre</p>
+          <p>Fresco y ligero, con energía rápida.</p>
+          <a class="boton" href="contacto.html?jugo=Piña Jengibre"><img src="img/botones/btn-pedir.svg" width="200" height="48" alt="Me interesa Piña Jengibre"></a>
+        </article>
+        <article class="tarjeta" id="sandia-hidrata" data-momento="durante">
+          <img src="img/fotos/jugo-sandia-hidrata.jpg" width="400" height="400" alt="Vaso de jugo Sandía Hidrata">
+          <span class="etiqueta durante">Durante</span>
+          <h3>Sandía Hidrata</h3>
+          <p class="ing">Sandía y limón</p>
+          <p>Mucha agua y un sabor que invita a seguir bebiendo.</p>
+          <a class="boton" href="contacto.html?jugo=Sandía Hidrata"><img src="img/botones/btn-pedir.svg" width="200" height="48" alt="Me interesa Sandía Hidrata"></a>
+        </article>
+        <article class="tarjeta" id="coco-kiwi" data-momento="durante">
+          <img src="img/fotos/jugo-coco-kiwi.jpg" width="400" height="400" alt="Vaso de jugo Coco Kiwi">
+          <span class="etiqueta durante">Durante</span>
+          <h3>Coco Kiwi</h3>
+          <p class="ing">Agua de coco y kiwi</p>
+          <p>Líquido y potasio para sesiones con mucho sudor.</p>
+          <a class="boton" href="contacto.html?jugo=Coco Kiwi"><img src="img/botones/btn-pedir.svg" width="200" height="48" alt="Me interesa Coco Kiwi"></a>
+        </article>
+        <article class="tarjeta" id="platano-power" data-momento="despues">
+          <img src="img/fotos/jugo-platano-power.jpg" width="400" height="400" alt="Vaso de jugo Plátano Power">
+          <span class="etiqueta despues">Después</span>
+          <h3>Plátano Power</h3>
+          <p class="ing">Plátano, avena y leche</p>
+          <p>Carbohidratos y, gracias a la leche, proteína.</p>
+          <a class="boton" href="contacto.html?jugo=Plátano Power"><img src="img/botones/btn-pedir.svg" width="200" height="48" alt="Me interesa Plátano Power"></a>
+        </article>
+        <article class="tarjeta" id="cereza-recupera" data-momento="despues">
+          <img src="img/fotos/jugo-cereza-recupera.jpg" width="400" height="400" alt="Vaso de jugo Cereza Recupera">
+          <span class="etiqueta despues">Después</span>
+          <h3>Cereza Recupera</h3>
+          <p class="ing">Cereza ácida y arándano</p>
+          <p>La cereza ácida se estudia por su apoyo a la recuperación muscular.</p>
+          <a class="boton" href="contacto.html?jugo=Cereza Recupera"><img src="img/botones/btn-pedir.svg" width="200" height="48" alt="Me interesa Cereza Recupera"></a>
+        </article>
+        <article class="tarjeta" id="verde-vital" data-momento="despues">
+          <img src="img/fotos/jugo-verde-vital.jpg" width="400" height="400" alt="Vaso de jugo Verde Vital">
+          <span class="etiqueta despues">Después</span>
+          <h3>Verde Vital</h3>
+          <p class="ing">Espinaca y pepino</p>
+          <p>Verduras para sumar micronutrientes a tu día.</p>
+          <a class="boton" href="contacto.html?jugo=Verde Vital"><img src="img/botones/btn-pedir.svg" width="200" height="48" alt="Me interesa Verde Vital"></a>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion ondas">
+      <div class="contenedor">
+        <h2>Ingredientes que usamos</h2>
+        <div class="ingredientes">
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-naranja.jpg" width="100" height="100" alt="Naranja"><figcaption>Naranja</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-limon.jpg" width="100" height="100" alt="Limón"><figcaption>Limón</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-platano.jpg" width="100" height="100" alt="Plátano"><figcaption>Plátano</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-sandia.jpg" width="100" height="100" alt="Sandía"><figcaption>Sandía</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-pina.jpg" width="100" height="100" alt="Piña"><figcaption>Piña</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-fresa.jpg" width="100" height="100" alt="Fresa"><figcaption>Fresa</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-betabel.jpg" width="100" height="100" alt="Betabel"><figcaption>Betabel</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-zanahoria.jpg" width="100" height="100" alt="Zanahoria"><figcaption>Zanahoria</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-espinaca.jpg" width="100" height="100" alt="Espinaca"><figcaption>Espinaca</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-manzana.jpg" width="100" height="100" alt="Manzana"><figcaption>Manzana</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-jengibre.jpg" width="100" height="100" alt="Jengibre"><figcaption>Jengibre</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-coco.jpg" width="100" height="100" alt="Coco"><figcaption>Coco</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-kiwi.jpg" width="100" height="100" alt="Kiwi"><figcaption>Kiwi</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-arandano.jpg" width="100" height="100" alt="Arándano"><figcaption>Arándano</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-cereza.jpg" width="100" height="100" alt="Cereza"><figcaption>Cereza</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-avena.jpg" width="100" height="100" alt="Avena"><figcaption>Avena</figcaption></figure>
+          <figure><img class="foto-ing" src="img/fotos/ingrediente-pepino.jpg" width="100" height="100" alt="Pepino"><figcaption>Pepino</figcaption></figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor columnas3">
+      <div>
+        <img src="img/logo/logo-blanco.svg" width="210" height="50" alt="VitaFuerza">
+        <p>Jugos naturales para acompañar tu entrenamiento.</p>
+      </div>
+      <div>
+        <h2>Explora</h2>
+        <p><a href="jugos.html">Jugos</a><br><a href="recetas.html">Recetas</a><br><a href="videos.html">Videos</a><br><a href="presentacion.html">Presentación del proyecto</a></p>
+      </div>
+      <div>
+        <h2>Aviso</h2>
+        <p>La información es educativa y no sustituye la orientación de un profesional en nutrición.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

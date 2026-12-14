@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jugos naturales para personas que van al gimnasio.">
+  <title>Inicio | VitaFuerza</title>
+  <link rel="icon" href="img/logo/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a href="index.html"><img class="logo" src="img/logo/logo-color.svg" width="210" height="50" alt="VitaFuerza, ir al inicio"></a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="index.html" class="activo" aria-current="page">Inicio</a></li>
+          <li><a href="jugos.html">Jugos</a></li>
+          <li><a href="beneficios.html">¿Cuándo tomarlos?</a></li>
+          <li><a href="recetas.html">Recetas</a></li>
+          <li><a href="videos.html">Videos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="contenedor dos">
+        <div>
+          <h1>Entrena fuerte.<br>Recupérate natural.</h1>
+          <p>Jugos de fruta y verdura pensados para cada momento de tu rutina en el gimnasio.</p>
+          <p><a class="boton" href="jugos.html"><img src="img/botones/btn-ver-jugos.svg" width="230" height="55" alt="Ver jugos"></a> <a class="boton" href="beneficios.html"><img src="img/botones/btn-beneficios.svg" width="230" height="55" alt="¿Cuándo tomarlo?"></a></p>
+        </div>
+        <div><img src="img/fotos/escena-entrenando.jpg" width="560" height="420" alt="Persona levantando mancuernas" class="redonda"></div>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor">
+        <h2>Elige según tu momento</h2>
+        <div class="columnas3 centro">
+          <a class="paso" href="beneficios.html#antes"><img src="img/iconos/rayo.svg" width="64" height="64" alt=""><h3>Antes</h3><p>Energía para arrancar.</p></a>
+          <a class="paso" href="beneficios.html#durante"><img src="img/iconos/gota.svg" width="64" height="64" alt=""><h3>Durante</h3><p>Hidratación mientras entrenas.</p></a>
+          <a class="paso" href="beneficios.html#despues"><img src="img/iconos/musculo.svg" width="64" height="64" alt=""><h3>Después</h3><p>Apoyo a la recuperación.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion ondas">
+      <div class="contenedor">
+        <h2>Los favoritos del gym</h2>
+        <div class="rejilla">
+        <article class="tarjeta" id="rojo-fuerza" data-momento="antes">
+          <img src="img/fotos/jugo-rojo-fuerza.jpg" width="400" height="400" alt="Vaso de jugo Rojo Fuerza">
+          <span class="etiqueta antes">Antes</span>
+          <h3>Rojo Fuerza</h3>
+          <p class="ing">Betabel y manzana</p>
+          
+        </article>
+        <article class="tarjeta" id="sandia-hidrata" data-momento="durante">
+          <img src="img/fotos/jugo-sandia-hidrata.jpg" width="400" height="400" alt="Vaso de jugo Sandía Hidrata">
+          <span class="etiqueta durante">Durante</span>
+          <h3>Sandía Hidrata</h3>
+          <p class="ing">Sandía y limón</p>
+          
+        </article>
+        <article class="tarjeta" id="platano-power" data-momento="despues">
+          <img src="img/fotos/jugo-platano-power.jpg" width="400" height="400" alt="Vaso de jugo Plátano Power">
+          <span class="etiqueta despues">Después</span>
+          <h3>Plátano Power</h3>
+          <p class="ing">Plátano, avena y leche</p>
+          
+        </article>
+        <article class="tarjeta" id="cereza-recupera" data-momento="despues">
+          <img src="img/fotos/jugo-cereza-recupera.jpg" width="400" height="400" alt="Vaso de jugo Cereza Recupera">
+          <span class="etiqueta despues">Después</span>
+          <h3>Cereza Recupera</h3>
+          <p class="ing">Cereza ácida y arándano</p>
+          
+        </article>
+        </div>
+        <p class="centro"><a class="boton" href="jugos.html"><img src="img/botones/btn-ver-jugos.svg" width="230" height="55" alt="Ver todos los jugos"></a></p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor dos">
+        <video controls preload="metadata" poster="videos/poster-presentacion.jpg">
+          <source src="videos/presentacion.mp4" type="video/mp4">
+        </video>
+        <div>
+          <h2>¿Por qué VitaFuerza?</h2>
+          <ul class="lista">
+            <li><img src="img/iconos/hoja.svg" width="64" height="64" alt=""> Ingredientes naturales</li>
+            <li><img src="img/iconos/corazon.svg" width="64" height="64" alt=""> Sin azúcar añadida</li>
+            <li><img src="img/iconos/mancuerna.svg" width="64" height="64" alt=""> Pensados para quien entrena</li>
+          </ul>
+          <a class="boton" href="videos.html"><img src="img/botones/btn-videos.svg" width="230" height="55" alt="Ver videos"></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor columnas3">
+      <div>
+        <img src="img/logo/logo-blanco.svg" width="210" height="50" alt="VitaFuerza">
+        <p>Jugos naturales para acompañar tu entrenamiento.</p>
+      </div>
+      <div>
+        <h2>Explora</h2>
+        <p><a href="jugos.html">Jugos</a><br><a href="recetas.html">Recetas</a><br><a href="videos.html">Videos</a><br><a href="presentacion.html">Presentación del proyecto</a></p>
+      </div>
+      <div>
+        <h2>Aviso</h2>
+        <p>La información es educativa y no sustituye la orientación de un profesional en nutrición.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

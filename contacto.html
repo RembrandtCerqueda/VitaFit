@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contacta a VitaFuerza.">
+  <title>Contacto | VitaFuerza</title>
+  <link rel="icon" href="img/logo/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a href="index.html"><img class="logo" src="img/logo/logo-color.svg" width="210" height="50" alt="VitaFuerza, ir al inicio"></a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="jugos.html">Jugos</a></li>
+          <li><a href="beneficios.html">¿Cuándo tomarlos?</a></li>
+          <li><a href="recetas.html">Recetas</a></li>
+          <li><a href="videos.html">Videos</a></li>
+          <li><a href="contacto.html" class="activo" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="encabezado">
+      <div class="contenedor">
+        <p class="migas"><a href="index.html">Inicio</a> / Contacto</p>
+        <h1>Contáctanos</h1>
+        <p>Cuéntanos qué jugo te interesa.</p>
+      </div>
+    </section>
+    <section class="seccion">
+      <div class="contenedor dos">
+        <form id="formulario">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" required>
+          <label for="correo">Correo electrónico</label>
+          <input id="correo" name="correo" type="email" required>
+          <label for="jugo">Jugo de interés</label>
+          <select id="jugo" name="jugo"><option>Rojo Fuerza</option><option>Naranja Energía</option><option>Piña Jengibre</option><option>Sandía Hidrata</option><option>Coco Kiwi</option><option>Plátano Power</option><option>Cereza Recupera</option><option>Verde Vital</option></select>
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+          <button type="submit" class="boton-limpio"><img src="img/botones/btn-enviar.svg" width="230" height="55" alt="Enviar mensaje"></button>
+          <p id="respuesta" role="status"></p>
+        </form>
+        <div>
+          <h2>Datos de contacto</h2>
+         
+          <ul class="lista">
+            <li><img src="img/iconos/correo.svg" width="64" height="64" alt=""> gimnasio@vitafuerza.com</li>
+            <li><img src="img/iconos/telefono.svg" width="64" height="64" alt=""> 777 789 35 56</li>
+            <li><img src="img/iconos/ubicacion.svg" width="64" height="64" alt=""> Junto a tu gimnasio</li>
+          </ul>
+          <a class="boton" href="index.html"><img src="img/botones/btn-inicio.svg" width="230" height="55" alt="Volver al inicio"></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor columnas3">
+      <div>
+        <img src="img/logo/logo-blanco.svg" width="210" height="50" alt="VitaFuerza">
+        <p>Jugos naturales para acompañar tu entrenamiento.</p>
+      </div>
+      <div>
+        <h2>Explora</h2>
+        <p><a href="jugos.html">Jugos</a><br><a href="recetas.html">Recetas</a><br><a href="videos.html">Videos</a><br><a href="presentacion.html">Presentación del proyecto</a></p>
+      </div>
+      <div>
+        <h2>Aviso</h2>
+        <p>La información es educativa y no sustituye la orientación de un profesional en nutrición.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+VITAFUERZA - Sitio básico para Dreamweaver
+==========================================
+
+CÓMO ABRIRLO EN DREAMWEAVER
+1. Descomprime el ZIP (no trabajes dentro del ZIP).
+2. En Dreamweaver: Sitio > Nuevo sitio.
+3. Nombre del sitio: VitaFuerza. Carpeta local del sitio: la carpeta VitaFuerza. Guardar.
+4. Abre index.html desde el panel Archivos.
+5. Para probar menú, filtros y videos usa "Vista previa en navegador" (F12).
+
+ANTES DE ENTREGAR
+- Abre presentacion.html y cambia tu nombre, materia, profesor y fecha
+  (busca el comentario CAMBIA AQUÍ TUS DATOS). Confirma la universidad.
+- El correo y teléfono de contacto.html son de ejemplo.
+- El formulario es de demostración: no envía mensajes.
+
+PÁGINAS
+index, jugos, beneficios, recetas, videos, contacto, presentacion (.html)
+
+CÓMO PONER FOTOGRAFÍAS REALES
+En img/fotos hay 29 imágenes provisionales (son ilustraciones).
+Reemplaza cada una por tu foto usando EXACTAMENTE el mismo nombre y
+formato .jpg. No hay que editar código: se recortan solas.
+  jugo-*.jpg          8 fotos de vasos de jugo (cuadradas de preferencia)
+  ingrediente-*.jpg  17 fotos de frutas y verduras (cuadradas)
+  escena-*.jpg        4 fotos (entrenando, hidratación, preparación, descanso)
+Fuentes gratuitas: pexels.com, unsplash.com, pixabay.com (revisa la licencia).
+
+CARPETAS
+css/     estilos.css
+js/      main.js
+fonts/   Poppins (licencia SIL OFL)
+videos/  3 videos MP4 sin audio + 3 portadas JPG (con ilustraciones)
+img/     logo, fondos, iconos, botones (SVG) y fotos (JPG)
+
+TOTAL DE RECURSOS GRÁFICOS: 61, todos usados en el sitio.

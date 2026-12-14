@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Videos cortos sobre jugos e hidratación.">
+  <title>Videos | VitaFuerza</title>
+  <link rel="icon" href="img/logo/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a href="index.html"><img class="logo" src="img/logo/logo-color.svg" width="210" height="50" alt="VitaFuerza, ir al inicio"></a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="jugos.html">Jugos</a></li>
+          <li><a href="beneficios.html">¿Cuándo tomarlos?</a></li>
+          <li><a href="recetas.html">Recetas</a></li>
+          <li><a href="videos.html" class="activo" aria-current="page">Videos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="encabezado">
+      <div class="contenedor">
+        <p class="migas"><a href="index.html">Inicio</a> / Videos</p>
+        <h1>Videos</h1>
+        <p>Cápsulas cortas, sin audio y con texto en pantalla.</p>
+      </div>
+    </section>
+    <section class="seccion">
+      <div class="contenedor columnas3">
+        <article class="tarjeta">
+          <video controls preload="metadata" poster="videos/poster-presentacion.jpg">
+            <source src="videos/presentacion.mp4" type="video/mp4">
+          </video>
+          <h3>Conoce VitaFuerza</h3>
+          <p>Qué tomar en cada momento.</p>
+        </article>
+        <article class="tarjeta">
+          <video controls preload="metadata" poster="videos/poster-batido-platano.jpg">
+            <source src="videos/batido-platano.mp4" type="video/mp4">
+          </video>
+          <h3>Receta: Plátano Power</h3>
+          <p>Tres pasos para después de entrenar.</p>
+        </article>
+        <article class="tarjeta">
+          <video controls preload="metadata" poster="videos/poster-hidratacion.jpg">
+            <source src="videos/hidratacion.mp4" type="video/mp4">
+          </video>
+          <h3>Hidratación en el gym</h3>
+          <p>Antes, durante y después.</p>
+        </article>
+      </div>
+      <p class="centro"><a class="boton" href="recetas.html"><img src="img/botones/btn-recetas.svg" width="230" height="55" alt="Ver recetas"></a></p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor columnas3">
+      <div>
+        <img src="img/logo/logo-blanco.svg" width="210" height="50" alt="VitaFuerza">
+        <p>Jugos naturales para acompañar tu entrenamiento.</p>
+      </div>
+      <div>
+        <h2>Explora</h2>
+        <p><a href="jugos.html">Jugos</a><br><a href="recetas.html">Recetas</a><br><a href="videos.html">Videos</a><br><a href="presentacion.html">Presentación del proyecto</a></p>
+      </div>
+      <div>
+        <h2>Aviso</h2>
+        <p>La información es educativa y no sustituye la orientación de un profesional en nutrición.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

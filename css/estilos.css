@@ -1,0 +1,117 @@
+/* VitaFuerza - hoja de estilos */
+
+/* 1. Tipografía (incluida en la carpeta fonts) */
+@font-face { font-family: "Poppins"; src: url("../fonts/Poppins-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Poppins"; src: url("../fonts/Poppins-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Poppins"; src: url("../fonts/Poppins-Bold.ttf"); font-weight: 700; }
+
+/* 2. Paleta de colores */
+:root {
+  --verde: #10261c;
+  --lima: #b6e63e;
+  --naranja: #ff7a1a;
+  --frambuesa: #d6275a;
+  --crema: #fbf7ee;
+}
+
+/* 3. Base */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Poppins", Arial, sans-serif; line-height: 1.6; color: var(--verde); background: var(--crema) url("../img/fondos/fondo-patron.svg"); }
+img, video { max-width: 100%; height: auto; }
+video { width: 100%; border-radius: 18px; background: var(--verde); }
+a { color: inherit; }
+h1 { font-size: 48px; line-height: 1.15; margin: 0 0 16px; }
+h2 { font-size: 30px; line-height: 1.25; margin: 0 0 20px; }
+h3 { margin: 8px 0 4px; }
+.contenedor { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+.angosto { max-width: 760px; }
+.centro { text-align: center; }
+.saltar { position: absolute; left: -999px; }
+.saltar:focus { left: 10px; top: 10px; z-index: 20; background: var(--lima); padding: 8px 14px; }
+a:focus, button:focus, input:focus, select:focus, textarea:focus { outline: 3px solid var(--naranja); outline-offset: 2px; }
+
+/* 4. Cabecera y menú */
+.cabecera { position: sticky; top: 0; z-index: 10; background: #ffffff; box-shadow: 0 2px 12px rgba(16,38,28,.12); }
+.barra { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; min-height: 76px; }
+.cabecera ul { display: flex; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; }
+.cabecera nav a { display: block; padding: 8px 13px; text-decoration: none; font-weight: 500; font-size: 15px; border-radius: 30px; }
+.cabecera nav a:hover { background: #eaf6c9; }
+.cabecera nav a.activo { background: var(--lima); }
+.menu-boton { display: none; }
+
+/* 5. Secciones y fondos */
+.seccion { padding: 64px 0; scroll-margin-top: 76px; }
+.hero { padding: 70px 0; color: var(--crema); background: var(--verde) url("../img/fondos/fondo-hero.svg") center / cover; }
+.encabezado { padding: 40px 0; color: var(--crema); background: var(--verde) url("../img/fondos/fondo-encabezado.svg") center / cover; }
+.encabezado h1 { font-size: 38px; margin-bottom: 4px; }
+.migas { font-size: 14px; margin: 0; }
+.ondas { background: #e9f5cf url("../img/fondos/fondo-ondas.svg") bottom / 100% auto; }
+.banner { padding: 56px 0; background: var(--naranja) url("../img/fondos/fondo-banner.svg") center / cover; }
+.pie { color: var(--crema); padding: 90px 0 30px; background: var(--verde) url("../img/fondos/fondo-pie.svg") top center / 1600px 300px; }
+.pie h2 { font-size: 18px; margin-bottom: 0; color: var(--lima); }
+
+/* 6. Diagramación */
+.dos { display: grid; grid-template-columns: 1fr 1fr; grid-gap: 48px; align-items: center; }
+.columnas3 { display: grid; grid-template-columns: repeat(3, 1fr); grid-gap: 24px; align-items: start; }
+.rejilla { display: grid; grid-template-columns: repeat(4, 1fr); grid-gap: 22px; margin-bottom: 24px; }
+.redonda { border-radius: 24px; display: block; }
+
+/* 7. Componentes */
+.boton { display: inline-block; margin: 6px 6px 6px 0; transition: transform .2s; }
+.boton:hover, .boton-limpio:hover { transform: translateY(-3px); }
+.boton-limpio { background: none; border: 0; padding: 0; margin-top: 16px; cursor: pointer; align-self: flex-start; }
+.paso, .tarjeta { background: #ffffff; border-radius: 20px; padding: 18px; text-decoration: none; box-shadow: 0 8px 24px rgba(16,38,28,.09); transition: transform .2s; }
+.paso:hover, .tarjeta:hover { transform: translateY(-4px); }
+.tarjeta img { display: block; margin: 0 auto; border-radius: 14px; }
+.tarjeta p { margin: 4px 0 8px; font-size: 14px; }
+.tarjeta .ing { font-weight: 500; color: #2f7a45; }
+.tarjeta .boton img { border-radius: 0; }
+.etiqueta { display: inline-block; margin-top: 10px; padding: 0 12px; border-radius: 20px; font-size: 12px; font-weight: 700; background: var(--lima); }
+.etiqueta.antes { background: #ffd0a8; }
+.etiqueta.despues { background: #f8c1d2; }
+.oculto { display: none !important; }
+.lista { list-style: none; padding: 0; }
+.lista li { display: flex; align-items: center; margin: 12px 0; }
+.lista img { margin-right: 14px; flex: none; }
+.filtros { display: flex; flex-wrap: wrap; justify-content: center; margin-bottom: 30px; }
+.filtros button { font: 500 15px "Poppins", Arial, sans-serif; margin: 5px; padding: 9px 22px; border: 2px solid var(--verde); border-radius: 30px; background: #ffffff; color: var(--verde); cursor: pointer; }
+.filtros button[aria-pressed="true"] { background: var(--verde); color: var(--crema); }
+.ingredientes { display: flex; flex-wrap: wrap; justify-content: center; }
+.ingredientes figure { width: 130px; margin: 8px; padding: 12px; background: #ffffff; border-radius: 16px; text-align: center; font-size: 14px; }
+.receta { margin-bottom: 40px; }
+
+/* 8. Formulario y datos */
+form { display: flex; flex-direction: column; background: #ffffff; padding: 28px; border-radius: 20px; }
+label { font-weight: 500; margin-top: 12px; }
+input, select, textarea { font: inherit; padding: 10px 12px; border: 2px solid #c9d3cc; border-radius: 10px; }
+.nota { font-size: 14px; color: #56665d; }
+.datos { background: #ffffff; padding: 28px; border-radius: 20px; }
+.datos dt { font-size: 13px; font-weight: 700; color: #2f7a45; }
+.datos dd { margin: 0 0 14px; font-size: 20px; }
+
+/* 9. Tablets y celulares */
+@media (max-width: 960px) {
+  .rejilla { grid-template-columns: repeat(2, 1fr); }
+  .menu-boton { display: block; font: 700 14px "Poppins", Arial, sans-serif; padding: 8px 18px; border: 0; border-radius: 30px; background: var(--lima); color: var(--verde); }
+  .js nav { display: none; width: 100%; padding-bottom: 12px; }
+  .js nav.abierto { display: block; }
+  .js .cabecera ul { flex-direction: column; }
+}
+@media (max-width: 720px) {
+  h1 { font-size: 34px; }
+  .dos, .columnas3 { grid-template-columns: 1fr; }
+  .logo { width: 170px; }
+}
+@media (max-width: 480px) {
+  .rejilla { grid-template-columns: 1fr; }
+}
+
+/* Evita que el formulario se salga de la pantalla */
+.dos > * { min-width: 0; }
+input, select, textarea { width: 100%; min-width: 0; }
+
+/* Fotografías: se recortan solas para que cualquier foto encaje */
+.tarjeta > img { width: 100%; height: 220px; object-fit: cover; }
+img.redonda { width: 100%; height: 380px; object-fit: cover; }
+.foto-ing { width: 100px; height: 100px; object-fit: cover; border-radius: 50%; }
